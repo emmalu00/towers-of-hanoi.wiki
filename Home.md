@@ -17,3 +17,5 @@ The GUI is structured with:
 * In the middle, there are three **FlowLayoutPanels**. These columns represent the poles/pegs for the discs to slide onto. The discs **Labels** that are created dynamically.
 * The **Buttons** below the **FlowLayoutPanels** allow the user to move discs between each of the panels. Note that Move Left in the first panel allows discs to be moved from panel one to panel three and Move Right on the third panel allows discs to be moved from panel three to panel one.
 
+![image](https://github.com/emmalu00/towers-of-hanoi/assets/106994328/0b427ab2-0a0f-46fd-b6bf-7d11aa18869d)
+
