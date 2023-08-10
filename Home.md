@@ -19,3 +19,6 @@ The GUI is structured with:
 
 ![image](https://github.com/emmalu00/towers-of-hanoi/assets/106994328/0b427ab2-0a0f-46fd-b6bf-7d11aa18869d)
 
+The UserInterface Class
+This is the main and only class. UserInterface houses all the properties, methods, and event handlers needed for this project.
+
