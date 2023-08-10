@@ -11,7 +11,7 @@ The user interface was developed in Visual Studio using Windows Forms.
 
 
 The GUI is structured with:
-* A **Button **and a **NumericUpDown** control in the top left hand corner that allows the user to change the number of discs and start a new game. The default number of discs is 3, but the user may choose to play a game with up to 11 discs. 
+* A **Button** and a **NumericUpDown** control in the top left hand corner that allows the user to change the number of discs and start a new game. The default number of discs is 3, but the user may choose to play a game with up to 11 discs. 
 * A **Label** in the top center that help keep track of the number of moves made. 
 * A Button and a **NumericUpDown** control with a corresponding Label in the top right hand corner. The button triggers the program algorithm to solve the puzzle automatically. The **NumericUpDown** control changes the delay between steps in milliseconds. 
 * In the middle, there are three **FlowLayoutPanels**. These columns represent the poles/pegs for the discs to slide onto. The discs **Labels** that are created dynamically.
